@@ -1,0 +1,5 @@
+Journals/
+__pycache__/
+*.pyc
+.vscode/
+journal/
